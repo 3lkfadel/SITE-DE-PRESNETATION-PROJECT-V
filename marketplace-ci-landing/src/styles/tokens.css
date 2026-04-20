@@ -1,0 +1,36 @@
+:root {
+  --red: #E8500A;
+  --gold: #F5A623;
+  --green: #1A6B3C;
+  --blue: #1560A8;
+  --dark: #1C1612;
+  --sand: #FDF6EE;
+  --peach: #FEF0E0;
+  --mint: #E8F4EC;
+  --sky: #E8F0FB;
+  --muted: #7A6E65;
+  --border: #E8DDD4;
+
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 100px;
+
+  /* Extended design tokens (SKILL enhancements) */
+  --shadow-sm: 0 2px 8px rgba(28, 22, 18, 0.06);
+  --shadow-md: 0 8px 24px rgba(28, 22, 18, 0.10);
+  --shadow-lg: 0 20px 48px rgba(28, 22, 18, 0.14);
+  --shadow-xl: 0 32px 80px rgba(28, 22, 18, 0.18);
+  --shadow-red: 0 12px 32px rgba(232, 80, 10, 0.25);
+  --shadow-green: 0 8px 24px rgba(26, 107, 60, 0.20);
+
+  --gradient-sand: linear-gradient(135deg, #FDF6EE 0%, #FEF0E0 100%);
+  --gradient-dark: linear-gradient(135deg, #1C1612 0%, #2A1F18 100%);
+  --gradient-red: linear-gradient(135deg, #E8500A 0%, #C73D00 100%);
+  --gradient-mesh: radial-gradient(ellipse at 20% 50%, rgba(232, 80, 10, 0.06) 0%, transparent 60%),
+                   radial-gradient(ellipse at 80% 20%, rgba(245, 166, 35, 0.08) 0%, transparent 60%),
+                   radial-gradient(ellipse at 50% 90%, rgba(21, 96, 168, 0.05) 0%, transparent 60%);
+}
