@@ -36,7 +36,7 @@ export const steps = [
     number: '02',
     icon: 'Lock',
     title: 'Paiement sécurisé',
-    description: "L'acheteur paie via Orange Money, Wave ou carte. Les fonds sont bloqués dans notre escrow sécurisé.",
+    description: "L'acheteur paie via Orange Money, Wave ou carte. Les fonds sont bloqués dans notre système sécurisé.",
     color: 'var(--green)',
   },
   {
@@ -81,7 +81,7 @@ export const testimonials = [
     id: 1,
     name: 'Aminata K.',
     role: 'Vendeuse de vêtements',
-    text: "J'ai vendu mon iPhone 13 en 2 jours. Le paiement escrow m'a donné confiance — mon argent était sécurisé dès que l'acheteur a payé.",
+    text: "J'ai vendu mon iPhone 13 en 2 jours. Le paiement sécurisé m'a donné confiance — mon argent était protégé dès que l'acheteur a payé.",
     rating: 5,
     initials: 'AK',
     color: '#1A6B3C',
@@ -137,7 +137,7 @@ export const faqs = [
   {
     id: 1,
     question: 'Comment fonctionne le paiement sécurisé ?',
-    answer: "Quand vous achetez, votre argent ne va pas directement au vendeur. Il est bloqué dans un compte escrow sécurisé. Ce n'est que lorsque vous confirmez avoir reçu l'article en bon état que les fonds sont libérés au vendeur. Si vous ne confirmez pas dans les 5 jours, notre équipe enquête.",
+    answer: "Quand vous achetez, votre argent ne va pas directement au vendeur. Il est bloqué dans un compte sécurisé. Ce n'est que lorsque vous confirmez avoir reçu l'article en bon état que les fonds sont libérés au vendeur. Si vous ne confirmez pas dans les 5 jours, notre équipe enquête.",
   },
   {
     id: 2,

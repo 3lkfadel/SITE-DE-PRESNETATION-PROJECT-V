@@ -39,7 +39,7 @@ export default function Hero() {
 
           {/* Subtitle */}
           <motion.p className={styles.subtitle} variants={fadeUp} custom={2}>
-            La première marketplace ivoirienne avec paiement escrow intégré.
+            La première marketplace ivoirienne avec paiement sécurisé intégré.
             Votre argent est bloqué jusqu'à confirmation de réception — zéro arnaque, 100% sécurisé.
           </motion.p>
 
@@ -110,7 +110,7 @@ export default function Hero() {
             </div>
             <div>
               <span className={styles.floatTitle}>Fonds sécurisés</span>
-              <span className={styles.floatSub}>Protégés par escrow</span>
+              <span className={styles.floatSub}>Fonds protégés à 100%</span>
             </div>
           </motion.div>
 

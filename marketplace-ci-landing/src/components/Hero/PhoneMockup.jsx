@@ -25,7 +25,7 @@ export default function PhoneMockup() {
             <span className={styles.cardSub}>128 Go · Comme neuf</span>
             <span className={styles.cardPrice}>520 000 F</span>
           </div>
-          <span className={styles.cardBadge}>Escrow</span>
+          <span className={styles.cardBadge}>Sécurisé</span>
         </div>
 
         <div className={styles.card}>
@@ -37,7 +37,7 @@ export default function PhoneMockup() {
             <span className={styles.cardSub}>Disc Edition · Parfait état</span>
             <span className={styles.cardPrice}>285 000 F</span>
           </div>
-          <span className={styles.cardBadge}>Escrow</span>
+          <span className={styles.cardBadge}>Sécurisé</span>
         </div>
       </div>
 

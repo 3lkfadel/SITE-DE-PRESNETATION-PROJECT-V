@@ -69,7 +69,7 @@ function EscrowFlow({ inView }) {
         <div className={styles.flowIcon} style={{ background: 'rgba(245,166,35,0.15)', border: '1.5px solid rgba(245,166,35,0.5)' }}>
           <ShieldCheck size={14} color="var(--gold)" />
         </div>
-        <span style={{ color: 'var(--gold)', fontWeight: 700 }}>Escrow</span>
+        <span style={{ color: 'var(--gold)', fontWeight: 700 }}>Sécurisé</span>
         <motion.div
           className={styles.lockBadge}
           animate={inView ? { rotate: [0, -5, 5, 0] } : {}}
@@ -269,7 +269,7 @@ export default function Features() {
                 animate={inView ? { opacity: 1, y: 0 } : {}}
                 transition={{ delay: 0.3, duration: 0.6 }}
               >
-                Paiement escrow —<br />
+                Paiement sécurisé —<br />
                 <span>ton argent est protégé</span>
               </motion.h3>
 
@@ -292,7 +292,7 @@ export default function Features() {
                 transition={{ delay: 0.8, duration: 0.4, type: 'spring' }}
               >
                 <ShieldCheck size={13} />
-                Technologie escrow certifiée
+                Technologie de paiement certifiée
               </motion.div>
             </div>
           </motion.div>

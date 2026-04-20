@@ -85,7 +85,7 @@ export default function CTA() {
           <span className={styles.dot} />
           <span>Aucune carte requise</span>
           <span className={styles.dot} />
-          <span>Paiement escrow sécurisé</span>
+          <span>Paiement 100% sécurisé</span>
         </motion.div>
       </motion.div>
     </section>

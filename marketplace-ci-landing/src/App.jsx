@@ -2,6 +2,7 @@ import './styles/globals.css'
 import Navbar from './components/Navbar/Navbar'
 import Hero from './components/Hero/Hero'
 import Problem from './components/Problem/Problem'
+import Solution from './components/Solution/Solution'
 import HowItWorks from './components/HowItWorks/HowItWorks'
 import Features from './components/Features/Features'
 import Testimonials from './components/Testimonials/Testimonials'
@@ -16,6 +17,7 @@ export default function App() {
       <main>
         <Hero />
         <Problem />
+        <Solution />
         <HowItWorks />
         <Features />
         <Testimonials />
